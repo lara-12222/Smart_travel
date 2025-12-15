@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الوجهات | SMART-TRAVEL</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dest-page">
+  <header>
+    <!-- العنوان  آيسلندا -->
+    <h1>آيسلندا</h1>
+  </header>
+
+  <main>
+    <!-- العنوان الفرعي   -->
+    <h2>اكتشف آيسلندا</h2>
+    <p>اختر من بين الشواطئ، المواقع التاريخية، والمعالم الطبيعية في رحلتك القادمة.</p>
+
+    <!-- أزرار الفلترة -->
+    <div class="filter-controls" id="filters">
+      <button data-type="All">الكل</button>
+      <button data-type="Beach">شواطئ</button>
+      <button data-type="Historic">تاريخية</button>
+      <button data-type="Nature">طبيعة</button>
+      <button data-type="Wellness">استجمام</button>
+    </div>
+
+    <!-- منطقة عرض الوجهات -->
+    <section id="destinations-container" class="responsive-grid"></section>
+  </main>
+<a href="index.html" class="back-home">Back to Home</a>
+  <footer>
+    <p>&copy; 2025 Smart-travel</p>
+  </footer>
+    <script src="js/dom.js"></script>
+  <script src="js/ajax.js"></script>
+
+</body>
+</html>

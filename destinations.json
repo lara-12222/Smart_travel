@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "The Blue Lagoon",
+    "type": "Wellness",
+    "image": "images/blue_lagoon.jpg",
+    "description": "منطقة مثالية للاستجمام والاسترخاء في المياه الدافئة."
+  },
+  {
+    "id": 2,
+    "name": "Gullfoss Waterfall",
+    "type": "Nature",
+    "image": "images/gullfoss.jpg",
+    "description": "شلال طبيعي مذهل يتميز بجماله وروعة منظره."
+  },
+  {
+    "id": 3,
+    "name": "Perlan Museum",
+    "type": "Historic",
+    "image": "images/perlan.jpeg",
+    "description": "متحف تاريخي يقدم تجربة فريدة عن ثقافة المدينة."
+  },
+  {
+    "id": 4,
+    "name": "Vík í Mýrdal (Black Sand Beach)",
+    "type": "Beach",
+    "image": "images/vik_beach.jpg",
+    "description": "شاطئ الرمال السوداء الخلاب، وجهة مثالية لعشاق الطبيعة."
+  }
+]
